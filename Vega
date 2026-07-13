@@ -1,0 +1,10 @@
+[
+  {
+    "id": "link.animedubhindi.scraper",
+    "name": "Anime Dub Hindi",
+    "version": "1.0.0",
+    "description": "Scrapes Hindi/Multi-audio dubbed Anime",
+    "manifest": "https://githubusercontent.comার_ইউজারনেম/আপনার_রিপোজিটরি_নাম/main/manifest.json",
+    "source": "https://githubusercontent.comার_ইউজারনেম/আপনার_রিপোজিটরি_নাম/main/index.js"
+  }
+}
